@@ -1,4 +1,5 @@
 # Heuristic Learning
+![Glory Lily and Sunflower Dataset](dataset/dataset.png)
 
 A small experiment to explore whether AI coding agents can develop image classifiers using code and logic instead of neural networks.
 
